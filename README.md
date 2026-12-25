@@ -74,7 +74,7 @@ repositories {
 }
 
 dependencies {
-    implementation "com.github.godsarmy:mlkit-markdown-translator-android:1.3.0"
+    implementation "com.github.godsarmy:mlkit-markdown-translator-android:1.3.1"
 }
 ```
 
@@ -88,7 +88,7 @@ repositories {
 }
 
 dependencies {
-    implementation("com.github.godsarmy:mlkit-markdown-translator-android:1.3.0")
+    implementation("com.github.godsarmy:mlkit-markdown-translator-android:1.3.1")
 }
 ```
 
@@ -199,7 +199,7 @@ When integrating through JitPack, you can pin a newer ML Kit version in your app
 
 ```gradle
 dependencies {
-    implementation "com.github.godsarmy:mlkit-markdown-translator-android:1.3.0"
+    implementation "com.github.godsarmy:mlkit-markdown-translator-android:1.3.1"
     implementation "com.google.mlkit:translate:17.0.3"
 }
 ```
